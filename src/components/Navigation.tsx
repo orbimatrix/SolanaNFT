@@ -19,46 +19,67 @@ export default function Navigation() {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
-            <Link href="/about" className="text-white hover:text-purple-300 transition-colors">
+          <div className="hidden md:flex items-center space-x-6 lg:space-x-8">
+            <Link href="/about" className="text-white hover:text-purple-300 transition-colors text-sm lg:text-base">
               About Us
             </Link>
-            <Link href="/signup" className="text-white hover:text-purple-300 transition-colors">
+            <Link href="/signup" className="text-white hover:text-purple-300 transition-colors text-sm lg:text-base">
               Sign Up
             </Link>
-            <Link href="/contact" className="text-white hover:text-purple-300 transition-colors">
+            <Link href="/contact" className="text-white hover:text-purple-300 transition-colors text-sm lg:text-base">
               Contact
             </Link>
-            <Link href="/login" className="bg-green-500 hover:bg-green-600 text-white px-6 py-2 rounded-lg transition-colors">
+            <Link href="/login" className="bg-green-500 hover:bg-green-600 text-white px-4 lg:px-6 py-2 rounded-lg transition-colors text-sm lg:text-base font-medium">
               Connect Wallet
             </Link>
           </div>
 
           {/* Mobile menu button */}
           <button
-            className="md:hidden text-white"
+            className="md:hidden text-white p-2"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
+            aria-label="Toggle mobile menu"
           >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+              {isMenuOpen ? (
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+              ) : (
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+              )}
             </svg>
           </button>
         </div>
 
         {/* Mobile Navigation */}
         {isMenuOpen && (
-          <div className="md:hidden bg-black/90 backdrop-blur-md border-t border-white/10">
+          <div className="md:hidden bg-black/95 backdrop-blur-md border-t border-white/10">
             <div className="px-2 pt-2 pb-3 space-y-1">
-                          <Link href="/about" className="block px-3 py-2 text-white hover:text-purple-300 transition-colors">
-              About Us
-            </Link>
-            <Link href="/signup" className="block px-3 py-2 text-white hover:text-purple-300 transition-colors">
-              Sign Up
-            </Link>
-            <Link href="/contact" className="block px-3 py-2 text-white hover:text-purple-300 transition-colors">
-              Contact
-            </Link>
-              <Link href="/login" className="block px-3 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg transition-colors">
+              <Link 
+                href="/about" 
+                className="block px-3 py-3 text-white hover:text-purple-300 transition-colors rounded-lg hover:bg-white/10"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                About Us
+              </Link>
+              <Link 
+                href="/signup" 
+                className="block px-3 py-3 text-white hover:text-purple-300 transition-colors rounded-lg hover:bg-white/10"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                Sign Up
+              </Link>
+              <Link 
+                href="/contact" 
+                className="block px-3 py-3 text-white hover:text-purple-300 transition-colors rounded-lg hover:bg-white/10"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                Contact
+              </Link>
+              <Link 
+                href="/login" 
+                className="block px-3 py-3 bg-green-500 hover:bg-green-600 text-white rounded-lg transition-colors font-medium"
+                onClick={() => setIsMenuOpen(false)}
+              >
                 Connect Wallet
               </Link>
             </div>

@@ -39,7 +39,7 @@ A cutting-edge digital trading card game built on the Solana blockchain, featuri
 
 ## 🛠️ Technology Stack
 
-- **Framework**: [Next.js 14](https://nextjs.org/) with App Router
+- **Framework**: [Next.js 15](https://nextjs.org/) with App Router
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS with custom CSS modules
 - **Animations**: Framer Motion

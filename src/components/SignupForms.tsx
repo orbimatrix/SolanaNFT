@@ -12,134 +12,144 @@ export default function SignupForms() {
 
   const handleAirdropSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Handle airdrop signup logic here
     setAirdropSubmitted(true);
     setTimeout(() => setAirdropSubmitted(false), 3000);
   };
 
   const handleAffiliateSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Handle affiliate signup logic here
     setAffiliateSubmitted(true);
     setTimeout(() => setAffiliateSubmitted(false), 3000);
   };
 
   const handleNotificationSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Handle notification signup logic here
     setNotificationSubmitted(true);
     setTimeout(() => setNotificationSubmitted(false), 3000);
   };
 
   return (
-    <section className="py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            Join the Revolution
+    <section className="py-16 sm:py-20 lg:py-24 bg-black/30">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Section Header */}
+        <div className="text-center mb-12 sm:mb-16 lg:mb-20">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 sm:mb-6">
+            Get Ready for Launch
           </h2>
-          <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-            Sign up for exclusive access to airdrops, affiliate programs, and launch notifications. 
-            Be among the first to experience the future of NFT gaming.
+          <p className="text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto">
+            Join our community and be among the first to experience the future of NFT trading card games.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        {/* Forms Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
           {/* Airdrop Signup */}
-          <div className="bg-gradient-to-br from-purple-500/20 to-pink-500/20 backdrop-blur-sm rounded-xl p-8 border border-white/10">
+          <div className="bg-gradient-to-br from-purple-600/20 to-pink-600/20 backdrop-blur-sm border border-purple-500/30 rounded-2xl p-6 sm:p-8 hover:border-purple-500/50 transition-all duration-300">
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-gradient-to-r from-purple-400 to-pink-400 rounded-full flex items-center justify-center mx-auto mb-4">
-                <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1" />
-                </svg>
+              <div className="w-16 h-16 bg-purple-600/30 rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-3xl">🎁</span>
               </div>
-              <h3 className="text-2xl font-bold text-white mb-2">Airdrop Access</h3>
-              <p className="text-gray-300">Get exclusive NFT cards and tokens before launch</p>
+              <h3 className="text-xl sm:text-2xl font-bold text-white mb-2">Airdrop Access</h3>
+              <p className="text-gray-300 text-sm sm:text-base">
+                Get exclusive NFT cards and tokens when we launch
+              </p>
             </div>
-            
+
             <form onSubmit={handleAirdropSubmit} className="space-y-4">
               <input
                 type="email"
                 value={airdropEmail}
                 onChange={(e) => setAirdropEmail(e.target.value)}
                 placeholder="Enter your email"
-                className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-400"
                 required
+                className="w-full px-4 py-3 bg-black/40 border border-purple-500/30 rounded-lg text-white placeholder-gray-400 focus:border-purple-500 focus:outline-none transition-all"
               />
               <button
                 type="submit"
-                className="w-full bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white py-3 rounded-lg font-semibold transition-all transform hover:scale-105"
+                disabled={airdropSubmitted}
+                className="w-full bg-purple-600 hover:bg-purple-700 disabled:bg-purple-800 text-white py-3 px-6 rounded-lg font-semibold transition-all transform hover:scale-105 disabled:transform-none"
               >
                 {airdropSubmitted ? 'Signed Up!' : 'Join Airdrop'}
               </button>
             </form>
           </div>
 
-          {/* Affiliate Signup */}
-          <div className="bg-gradient-to-br from-blue-500/20 to-cyan-500/20 backdrop-blur-sm rounded-xl p-8 border border-white/10">
+          {/* Affiliate Program */}
+          <div className="bg-gradient-to-br from-blue-600/20 to-cyan-600/20 backdrop-blur-sm border border-blue-500/30 rounded-2xl p-6 sm:p-8 hover:border-blue-500/50 transition-all duration-300">
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-gradient-to-r from-blue-400 to-cyan-400 rounded-full flex items-center justify-center mx-auto mb-4">
-                <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-                </svg>
+              <div className="w-16 h-16 bg-blue-600/30 rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-3xl">🤝</span>
               </div>
-              <h3 className="text-2xl font-bold text-white mb-2">Affiliate Program</h3>
-              <p className="text-gray-300">Earn rewards by promoting our game to your community</p>
+              <h3 className="text-xl sm:text-2xl font-bold text-white mb-2">Affiliate Program</h3>
+              <p className="text-gray-300 text-sm sm:text-base">
+                Earn rewards by bringing friends to our platform
+              </p>
             </div>
-            
+
             <form onSubmit={handleAffiliateSubmit} className="space-y-4">
               <input
                 type="email"
                 value={affiliateEmail}
                 onChange={(e) => setAffiliateEmail(e.target.value)}
                 placeholder="Enter your email"
-                className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-400"
                 required
+                className="w-full px-4 py-3 bg-black/40 border border-blue-500/30 rounded-lg text-white placeholder-gray-400 focus:border-blue-500 focus:outline-none transition-all"
               />
               <button
                 type="submit"
-                className="w-full bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-blue-600 hover:to-cyan-600 text-white py-3 rounded-lg font-semibold transition-all transform hover:scale-105"
+                disabled={affiliateSubmitted}
+                className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-blue-800 text-white py-3 px-6 rounded-lg font-semibold transition-all transform hover:scale-105 disabled:transform-none"
               >
-                {affiliateSubmitted ? 'Signed Up!' : 'Join Affiliate Program'}
+                {affiliateSubmitted ? 'Joined!' : 'Become Affiliate'}
               </button>
             </form>
           </div>
 
-          {/* Notification Signup */}
-          <div className="bg-gradient-to-br from-green-500/20 to-yellow-500/20 backdrop-blur-sm rounded-xl p-8 border border-white/10">
+          {/* Launch Notifications */}
+          <div className="bg-gradient-to-br from-green-600/20 to-emerald-600/20 backdrop-blur-sm border border-green-500/30 rounded-2xl p-6 sm:p-8 hover:border-green-500/50 transition-all duration-300 md:col-span-2 lg:col-span-1">
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-gradient-to-r from-green-400 to-yellow-400 rounded-full flex items-center justify-center mx-auto mb-4">
-                <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 17h5l-5 5v-5zM4 19h6a2 2 0 002-2V7a2 2 0 00-2-2H4a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                </svg>
+              <div className="w-16 h-16 bg-green-600/30 rounded-full flex items-center justify-center mx-auto mb-4">
+                <span className="text-3xl">🚀</span>
               </div>
-              <h3 className="text-2xl font-bold text-white mb-2">Launch Notifications</h3>
-              <p className="text-gray-300">Be the first to know when the game goes live</p>
+              <h3 className="text-xl sm:text-2xl font-bold text-white mb-2">Launch Notifications</h3>
+              <p className="text-gray-300 text-sm sm:text-base">
+                Be the first to know when we go live
+              </p>
             </div>
-            
+
             <form onSubmit={handleNotificationSubmit} className="space-y-4">
               <input
                 type="email"
                 value={notificationEmail}
                 onChange={(e) => setNotificationEmail(e.target.value)}
                 placeholder="Enter your email"
-                className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-green-400"
                 required
+                className="w-full px-4 py-3 bg-black/40 border border-green-500/30 rounded-lg text-white placeholder-gray-400 focus:border-green-500 focus:outline-none transition-all"
               />
               <button
                 type="submit"
-                className="w-full bg-gradient-to-r from-green-500 to-yellow-500 hover:from-green-600 hover:to-yellow-600 text-white py-3 rounded-lg font-semibold transition-all transform hover:scale-105"
+                disabled={notificationSubmitted}
+                className="w-full bg-green-600 hover:bg-green-700 disabled:bg-green-800 text-white py-3 px-6 rounded-lg font-semibold transition-all transform hover:scale-105 disabled:transform-none"
               >
-                {notificationSubmitted ? 'Signed Up!' : 'Get Notified'}
+                {notificationSubmitted ? 'Subscribed!' : 'Get Notified'}
               </button>
             </form>
           </div>
         </div>
 
-        <div className="text-center mt-12">
-          <p className="text-gray-400 text-sm">
-            By signing up, you agree to receive communications from SolanaNFT. You can unsubscribe at any time.
+        {/* Bottom CTA */}
+        <div className="text-center mt-12 sm:mt-16">
+          <p className="text-gray-300 mb-6 text-sm sm:text-base">
+            Already excited? Share this with your friends and build the community together!
           </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <button className="bg-white/10 hover:bg-white/20 border border-white/20 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold transition-all hover:scale-105">
+              Share on Twitter
+            </button>
+            <button className="bg-white/10 hover:bg-white/20 border border-white/20 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold transition-all hover:scale-105">
+              Share on Discord
+            </button>
+          </div>
         </div>
       </div>
     </section>
