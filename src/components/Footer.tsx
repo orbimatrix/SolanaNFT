@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function Footer() {
   return (
@@ -18,10 +19,10 @@ export default function Footer() {
             </p>
             <div className="flex space-x-4">
               <a href="#" className="text-gray-400 hover:text-white transition-colors p-2">
-                <img src="/x_logo.png" alt="X (Twitter)" className="w-6 h-6" />
+                <Image src="/x_logo.png" alt="X (Twitter)" width={24} height={24} />
               </a>
               <a href="#" className="text-gray-400 hover:text-white transition-colors p-2">
-                <img src="/discord_logo.svg" alt="Discord" className="w-6 h-6" />
+                <Image src="/discord_logo.svg" alt="Discord" width={24} height={24} />
               </a>
              
             </div>

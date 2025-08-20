@@ -41,8 +41,8 @@ export default function AboutPage() {
             <h2 className="text-4xl font-bold text-white mb-8 text-center">Our Mission</h2>
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div>
-                <p className="text-lg text-gray-300 leading-relaxed mb-6">
-                  We're building the future of digital collectibles by combining the excitement of trading card games with the transparency and security of blockchain technology.
+                <p className="text-lg text-gray-300 mb-8">
+                  We&apos;re building the future of digital collectibles with cutting-edge blockchain technology.
                 </p>
                 <p className="text-lg text-gray-300 leading-relaxed">
                   Our platform ensures every card pull is provably fair, every transaction is transparent, and every player has true ownership of their digital assets.

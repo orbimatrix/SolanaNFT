@@ -21,8 +21,8 @@ export default function TermsPage() {
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
               Terms & <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-500">Conditions</span>
             </h1>
-            <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-              Please read these terms carefully before using our platform and services.
+            <p className="text-lg text-gray-300 mb-8">
+              By accessing and using our platform, you agree to these terms and conditions. Please read them carefully.
             </p>
           </motion.div>
         </div>
@@ -105,7 +105,7 @@ export default function TermsPage() {
                   <li>• Violating any applicable laws or regulations</li>
                   <li>• Attempting to manipulate or exploit the platform</li>
                   <li>• Engaging in fraudulent or deceptive practices</li>
-                  <li>• Interfering with the platform's security measures</li>
+                  <li>• Interfering with the platform&apos;s security measures</li>
                   <li>• Harassing or abusing other users</li>
                   <li>• Distributing malicious software or content</li>
                 </ul>

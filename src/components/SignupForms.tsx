@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Image from 'next/image';
 
 export default function SignupForms() {
   const [airdropEmail, setAirdropEmail] = useState('');
@@ -144,10 +145,10 @@ export default function SignupForms() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button className="bg-white/10 hover:bg-white/20 border border-white/20 text-white p-6 rounded-lg transition-all hover:scale-105 flex items-center justify-center">
-              <img src="/x_logo.png" alt="Share on X (Twitter)" className="w-8 h-8" />
+              <Image src="/x_logo.png" alt="Share on X (Twitter)" width={32} height={32} />
             </button>
             <button className="bg-white/10 hover:bg-white/20 border border-white/20 text-white p-6 rounded-lg transition-all hover:scale-105 flex items-center justify-center">
-              <img src="/discord_logo.svg" alt="Share on Discord" className="w-8 h-8" />
+              <Image src="/discord_logo.svg" alt="Share on Discord" width={32} height={32} />
             </button>
           </div>
         </div>

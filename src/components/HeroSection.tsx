@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import Image from 'next/image';
 
 export default function HeroSection() {
   return (
@@ -46,10 +47,11 @@ export default function HeroSection() {
         >
           {/* Card Background with NFT Image */}
           <div className="absolute inset-0 rounded-2xl overflow-hidden">
-            <img 
+            <Image 
               src="/nft.png" 
               alt="NFT Card" 
-              className="w-full h-full object-cover"
+              layout="fill"
+              objectFit="cover"
             />
             {/* Play Button Overlay */}
             <div className="absolute inset-0 flex items-center justify-center bg-black/20 group-hover:bg-black/10 transition-colors duration-300">

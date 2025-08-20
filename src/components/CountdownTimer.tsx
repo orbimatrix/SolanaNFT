@@ -142,7 +142,7 @@ export default function CountdownTimer() {
           className="mt-12 sm:mt-16"
         >
           <p className="text-gray-300 mb-6 text-sm sm:text-base">
-            Don't miss out! Sign up now for early access and exclusive rewards.
+            Don&apos;t miss out! Sign up now for early access and exclusive rewards.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button className="bg-purple-600 hover:bg-purple-700 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold transition-all transform hover:scale-105">

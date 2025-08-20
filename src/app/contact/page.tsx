@@ -42,8 +42,8 @@ export default function ContactPage() {
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-6">
               Get in <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-500">Touch</span>
             </h1>
-            <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-              Have questions about our platform? Want to become an affiliate? We'd love to hear from you!
+            <p className="text-gray-300 mb-6">
+              Don&apos;t see what you&apos;re looking for? Send us a message and we&apos;ll get back to you within 24 hours.
             </p>
           </motion.div>
         </div>
@@ -183,7 +183,7 @@ export default function ContactPage() {
             className="text-center mb-12"
           >
             <h2 className="text-4xl font-bold text-white mb-4">Other Ways to Reach Us</h2>
-            <p className="text-xl text-gray-300">We're here to help and answer any questions you might have</p>
+            <p className="text-xl text-gray-300">We&apos;re here to help and answer any questions you might have</p>
           </motion.div>
 
           <div className="grid md:grid-cols-3 gap-8">
