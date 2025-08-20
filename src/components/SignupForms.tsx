@@ -143,11 +143,11 @@ export default function SignupForms() {
             Already excited? Share this with your friends and build the community together!
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="bg-white/10 hover:bg-white/20 border border-white/20 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold transition-all hover:scale-105">
-              Share on Twitter
+            <button className="bg-white/10 hover:bg-white/20 border border-white/20 text-white p-6 rounded-lg transition-all hover:scale-105 flex items-center justify-center">
+              <img src="/x_logo.png" alt="Share on X (Twitter)" className="w-8 h-8" />
             </button>
-            <button className="bg-white/10 hover:bg-white/20 border border-white/20 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold transition-all hover:scale-105">
-              Share on Discord
+            <button className="bg-white/10 hover:bg-white/20 border border-white/20 text-white p-6 rounded-lg transition-all hover:scale-105 flex items-center justify-center">
+              <img src="/discord_logo.svg" alt="Share on Discord" className="w-8 h-8" />
             </button>
           </div>
         </div>
