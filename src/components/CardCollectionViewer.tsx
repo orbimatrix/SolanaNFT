@@ -10,18 +10,18 @@ export default function CardCollectionViewer() {
   const [searchQuery, setSearchQuery] = useState('');
 
   // Mock card collection data
-  const cardCollection = [
-    { id: 1, name: 'Ancient Guardian', rarity: 'Legendary', type: 'Creature', power: 8, defense: 6, image: '👑', owned: 1, total: 50 },
-    { id: 2, name: 'Mystic Shaman', rarity: 'Mystic', type: 'Spell', power: 5, defense: 3, image: '✨', owned: 2, total: 250 },
-    { id: 3, name: 'Thunder Drake', rarity: 'Rare', type: 'Creature', power: 6, defense: 4, image: '🟡', owned: 3, total: 1250 },
-    { id: 4, name: 'Frost Giant', rarity: 'Uncommon', type: 'Creature', power: 4, defense: 3, image: '🔵', owned: 5, total: 3750 },
-    { id: 5, name: 'Forest Sprite', rarity: 'Common', type: 'Creature', power: 2, defense: 1, image: '⚪', owned: 8, total: 10000 },
-    { id: 6, name: 'Fire Elemental', rarity: 'Uncommon', type: 'Creature', power: 5, defense: 2, image: '🔵', owned: 4, total: 3750 },
-    { id: 7, name: 'Water Spirit', rarity: 'Common', type: 'Spell', power: 1, defense: 1, image: '⚪', owned: 6, total: 10000 },
-    { id: 8, name: 'Earth Golem', rarity: 'Rare', type: 'Creature', power: 7, defense: 5, image: '🟡', owned: 2, total: 1250 },
-    { id: 9, name: 'Wind Rider', rarity: 'Common', type: 'Creature', power: 3, defense: 2, image: '⚪', owned: 7, total: 10000 },
-    { id: 10, name: 'Lightning Bolt', rarity: 'Uncommon', type: 'Spell', power: 4, defense: 0, image: '🔵', owned: 3, total: 3750 }
-  ];
+  const cardCollection = useMemo(() => [
+    { id: 1, name: 'Ancient Guardian', rarity: 'Legendary' as const, type: 'Creature', power: 8, defense: 6, image: '👑', owned: 1, total: 50 },
+    { id: 2, name: 'Mystic Shaman', rarity: 'Mystic' as const, type: 'Spell', power: 5, defense: 3, image: '✨', owned: 2, total: 250 },
+    { id: 3, name: 'Thunder Drake', rarity: 'Rare' as const, type: 'Creature', power: 6, defense: 4, image: '🟡', owned: 3, total: 1250 },
+    { id: 4, name: 'Frost Giant', rarity: 'Uncommon' as const, type: 'Creature', power: 4, defense: 3, image: '🔵', owned: 5, total: 3750 },
+    { id: 5, name: 'Forest Sprite', rarity: 'Common' as const, type: 'Creature', power: 2, defense: 1, image: '⚪', owned: 8, total: 10000 },
+    { id: 6, name: 'Fire Elemental', rarity: 'Uncommon' as const, type: 'Creature', power: 5, defense: 2, image: '🔵', owned: 4, total: 3750 },
+    { id: 7, name: 'Water Spirit', rarity: 'Common' as const, type: 'Spell', power: 1, defense: 1, image: '⚪', owned: 6, total: 10000 },
+    { id: 8, name: 'Earth Golem', rarity: 'Rare' as const, type: 'Creature', power: 7, defense: 5, image: '🟡', owned: 2, total: 1250 },
+    { id: 9, name: 'Wind Rider', rarity: 'Common' as const, type: 'Creature', power: 3, defense: 2, image: '⚪', owned: 7, total: 10000 },
+    { id: 10, name: 'Lightning Bolt', rarity: 'Uncommon' as const, type: 'Spell', power: 4, defense: 0, image: '🔵', owned: 3, total: 3750 }
+  ], []);
 
   const rarities = ['All', 'Common', 'Uncommon', 'Rare', 'Mystic', 'Legendary'];
 
@@ -60,7 +60,7 @@ export default function CardCollectionViewer() {
     });
     
     return filtered;
-  }, [selectedRarity, sortBy, searchQuery]);
+  }, [selectedRarity, sortBy, searchQuery, cardCollection]);
 
   const getRarityColor = (rarity: string) => {
     switch (rarity) {

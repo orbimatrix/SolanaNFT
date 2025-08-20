@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import Image from 'next/image';
 
 export default function HeroSection() {
   return (
@@ -63,10 +64,11 @@ export default function HeroSection() {
           {/* NFT Background Image */}
           <div className="absolute inset-0 bg-gradient-to-br from-purple-600/20 to-blue-600/20 rounded-2xl">
             <div className="absolute inset-0 bg-black/40 rounded-2xl"></div>
-            <img 
+            <Image 
               src="/nft.png" 
               alt="NFT Background" 
-              className="absolute inset-0 w-full h-full object-cover rounded-2xl opacity-60"
+              fill
+              className="object-cover rounded-2xl opacity-60"
             />
           </div>
           

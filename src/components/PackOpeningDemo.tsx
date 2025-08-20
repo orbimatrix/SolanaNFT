@@ -5,7 +5,14 @@ import { motion, AnimatePresence } from 'framer-motion';
 
 export default function PackOpeningDemo() {
   const [isOpening, setIsOpening] = useState(false);
-  const [openedCards, setOpenedCards] = useState<any[]>([]);
+  const [openedCards, setOpenedCards] = useState<Array<{
+    rarity: string;
+    color: string;
+    count: number;
+    icon: string;
+    special?: string;
+    id: string;
+  }>>([]);
   const [packCount, setPackCount] = useState(0);
 
   const cardTypes = [

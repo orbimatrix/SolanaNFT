@@ -78,7 +78,7 @@ export default function CardShowcase() {
           {/* Rarity Selection */}
           <div className="space-y-4">
             <h3 className="text-2xl font-bold text-white mb-6">Select Rarity</h3>
-            {cardRarities.map((rarity, index) => (
+            {cardRarities.map((rarity) => (
               <motion.div
                 key={rarity.name}
                 whileHover={{ scale: 1.02, x: 10 }}

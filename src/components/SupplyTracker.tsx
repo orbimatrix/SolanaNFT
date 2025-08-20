@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import { motion } from 'framer-motion';
 import '../app/supply-tracker/supply-tracker.css';
 
@@ -21,6 +21,35 @@ export default function SupplyTracker() {
     Mystic: { total: 250, remaining: 250, percentage: 100 },
     Legendary: { total: 50, remaining: 50, percentage: 100 }
   });
+
+  const calculateEstimatedCompletion = (remaining: number, rate: number) => {
+    if (rate === 0) return 'Unknown';
+    const hours = Math.ceil(remaining / rate);
+    const days = Math.ceil(hours / 24);
+    if (days > 1) return `${days} days`;
+    if (hours > 1) return `${hours} hours`;
+    return `${remaining} minutes`;
+  };
+
+  const updateRaritySupply = useCallback((openedPacks: number) => {
+    const newRaritySupply = { ...raritySupply };
+    
+    // Simulate card distribution
+    Object.keys(newRaritySupply).forEach(rarity => {
+      const total = newRaritySupply[rarity as keyof typeof newRaritySupply].total;
+      const opened = Math.floor(openedPacks * (total / supplyData.totalPacks));
+      const remaining = Math.max(0, total - opened);
+      const percentage = Math.round((remaining / total) * 100);
+      
+      newRaritySupply[rarity as keyof typeof newRaritySupply] = {
+        total,
+        remaining,
+        percentage
+      };
+    });
+    
+    setRaritySupply(newRaritySupply);
+  }, [raritySupply, supplyData.totalPacks]);
 
   // Simulate real-time updates
   useEffect(() => {
@@ -45,47 +74,9 @@ export default function SupplyTracker() {
     }, 3000); // Update every 3 seconds
 
     return () => clearInterval(interval);
-  }, [supplyData.openedPacks, supplyData.totalPacks]);
+  }, [supplyData.openedPacks, supplyData.totalPacks, updateRaritySupply]);
 
-  const calculateEstimatedCompletion = (remaining: number, rate: number) => {
-    if (rate === 0) return 'Unknown';
-    const hours = Math.ceil(remaining / rate);
-    const days = Math.ceil(hours / 24);
-    if (days > 1) return `${days} days`;
-    if (hours > 1) return `${hours} hours`;
-    return `${remaining} minutes`;
-  };
 
-  const updateRaritySupply = (openedPacks: number) => {
-    const newRaritySupply = { ...raritySupply };
-    
-    // Simulate card distribution
-    Object.keys(newRaritySupply).forEach(rarity => {
-      const total = newRaritySupply[rarity as keyof typeof newRaritySupply].total;
-      const opened = Math.floor(openedPacks * (total / supplyData.totalPacks));
-      const remaining = Math.max(0, total - opened);
-      const percentage = Math.round((remaining / total) * 100);
-      
-      newRaritySupply[rarity as keyof typeof newRaritySupply] = {
-        total,
-        remaining,
-        percentage
-      };
-    });
-    
-    setRaritySupply(newRaritySupply);
-  };
-
-  const getRarityColor = (rarity: string) => {
-    switch (rarity) {
-      case 'Common': return 'from-gray-400 to-gray-600';
-      case 'Uncommon': return 'from-blue-400 to-blue-600';
-      case 'Rare': return 'from-yellow-400 to-yellow-600';
-      case 'Mystic': return 'from-purple-400 to-purple-600';
-      case 'Legendary': return 'from-orange-400 to-red-600';
-      default: return 'from-gray-400 to-gray-600';
-    }
-  };
 
   const getRarityIcon = (rarity: string) => {
     switch (rarity) {
