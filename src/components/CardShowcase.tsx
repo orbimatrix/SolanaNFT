@@ -117,7 +117,7 @@ export default function CardShowcase() {
                 className="relative"
               >
                 {/* Card */}
-                <div className={`relative w-80 h-96 mx-auto bg-gradient-to-br ${selectedCard.color} rounded-2xl shadow-2xl border-4 ${selectedCard.borderColor} overflow-hidden`}>
+                <div className={`relative w-80 h-[28rem] mx-auto bg-gradient-to-br ${selectedCard.color} rounded-2xl shadow-2xl border-4 ${selectedCard.borderColor} overflow-hidden`}>
                   {/* Card Background Pattern */}
                   <div className="absolute inset-0 opacity-20">
                     <div className="absolute top-4 left-4 w-16 h-16 border-2 border-white/30 rounded-lg"></div>

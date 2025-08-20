@@ -1,7 +1,7 @@
 /* Supply Tracker Page Specific Styles */
 
 .supply-tracker-hero {
-  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+  background: #000000;
   position: relative;
   overflow: hidden;
 }
@@ -99,7 +99,7 @@
 }
 
 .supply-cta-section {
-  background: linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(59, 130, 246, 0.1) 100%);
+  background: linear-gradient(135deg, rgba(140, 101, 232, 0.1) 0%, rgba(103, 59, 246, 0.1) 100%);
   border: 1px solid rgba(139, 92, 246, 0.2);
   backdrop-filter: blur(20px);
 }

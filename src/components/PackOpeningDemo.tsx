@@ -9,11 +9,11 @@ export default function PackOpeningDemo() {
   const [packCount, setPackCount] = useState(0);
 
   const cardTypes = [
-    { rarity: 'Common', color: 'from-gray-400 to-gray-600', count: 8, icon: '⚪' },
-    { rarity: 'Uncommon', color: 'from-blue-400 to-blue-600', count: 3, icon: '🔵' },
-    { rarity: 'Rare', color: 'from-yellow-400 to-yellow-600', count: 1, icon: '🟡' },
-    { rarity: 'Mystic', color: 'from-purple-400 to-purple-600', count: 0, icon: '✨', special: 'Every 5th pack' },
-    { rarity: 'Legendary', color: 'from-orange-400 to-red-600', count: 0, icon: '👑', special: 'Every 20th pack' }
+    { rarity: 'Common', color: 'from-gray-700 to-gray-100', count: 8, icon: '⚪' },
+    { rarity: 'Uncommon', color: 'from-blue-700 to-blue-100', count: 3, icon: '🔵' },
+    { rarity: 'Rare', color: 'from-yellow-700 to-yellow-100', count: 1, icon: '🟡' },
+    { rarity: 'Mystic', color: 'from-purple-600 to-purple-100', count: 0, icon: '✨', special: 'Every 5th pack' },
+    { rarity: 'Legendary', color: 'from-orange-900 to-red-600', count: 0, icon: '👑', special: 'Every 20th pack' }
   ];
 
   const simulatePackOpening = () => {
@@ -131,7 +131,7 @@ export default function PackOpeningDemo() {
                       initial={{ opacity: 0, x: -50 }}
                       animate={{ opacity: 1, x: 0 }}
                       transition={{ duration: 0.5, delay: index * 0.1 }}
-                      className={`bg-gradient-to-r ${card.color} backdrop-blur-sm border border-white/20 rounded-xl p-4 flex items-center justify-between`}
+                      className={`bg-gradient-to-r ${card.color} backdrop-blur-sm border border-white/30 rounded-xl p-4 flex items-center justify-between shadow-lg`}
                     >
                       <div className="flex items-center space-x-3">
                         <span className="text-2xl">{card.icon}</span>

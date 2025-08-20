@@ -28,7 +28,7 @@ export default function HeroSection() {
           <h1 className="text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-3 sm:mb-4 lg:mb-6 tracking-wider leading-tight">
             Callers of the Current
           </h1>
-          <div className="inline-block bg-gradient-to-r from-purple-600 to-blue-600 text-white px-4 sm:px-6 py-2 sm:py-3 rounded-full text-sm sm:text-base lg:text-lg font-semibold uppercase tracking-widest">
+          <div className="inline-block bg-gradient-to-br from-purple-900 to-purple-800 text-white px-4 sm:px-6 py-2 sm:py-3 rounded-2xl text-sm sm:text-base lg:text-lg font-semibold uppercase tracking-widest border border-purple-600/30">
             Genesis NFT Trading Card Game
           </div>
         </motion.div>
@@ -60,43 +60,27 @@ export default function HeroSection() {
             boxShadow: '0 0 30px rgba(147, 51, 234, 0.3)' // Initial subtle glow
           }}
         >
-          {/* Booster Pack Design */}
-          <div className="absolute inset-0 bg-gradient-to-br from-orange-400 to-red-500 rounded-2xl">
-            {/* Pack Content */}
-            <div className="absolute inset-2 bg-black/90 rounded-xl p-3 sm:p-4 md:p-6 flex flex-col">
-              {/* Pack Title */}
-              <div className="text-lg sm:text-xl md:text-2xl font-bold text-white mb-2 text-center">Genesis Booster Pack</div>
-              
-              {/* Card Counts */}
-              <div className="flex-1 flex items-center justify-center space-x-2 sm:space-x-3 md:space-x-4">
-                <div className="text-center">
-                  <div className="text-2xl sm:text-3xl font-bold text-gray-300">8</div>
-                  <div className="text-xs sm:text-sm text-gray-400">Common</div>
-                </div>
-                <div className="text-center">
-                  <div className="text-2xl sm:text-3xl font-bold text-blue-400">3</div>
-                  <div className="text-xs sm:text-sm text-blue-300">Uncommon</div>
-                </div>
-                <div className="text-center">
-                  <div className="text-2xl sm:text-3xl font-bold text-yellow-400">1</div>
-                  <div className="text-xs sm:text-sm text-yellow-300">Rare</div>
-                </div>
-              </div>
-              
-              {/* Special Cards Info */}
-              <div className="text-center text-xs sm:text-sm text-gray-400">
-                <div>Mystic: Every 5th pack</div>
-                <div>Legendary: Every 20th pack</div>
-              </div>
-            </div>
+          {/* NFT Background Image */}
+          <div className="absolute inset-0 bg-gradient-to-br from-purple-600/20 to-blue-600/20 rounded-2xl">
+            <div className="absolute inset-0 bg-black/40 rounded-2xl"></div>
+            <img 
+              src="/nft.png" 
+              alt="NFT Background" 
+              className="absolute inset-0 w-full h-full object-cover rounded-2xl opacity-60"
+            />
           </div>
           
-          {/* Open Pack Button Overlay */}
-          <div className="absolute inset-0 flex items-center justify-center bg-black/20 group-hover:bg-black/10 transition-colors duration-300">
-            <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center border border-white/30
+          {/* Video Placeholder */}
+          <div className="relative z-10 w-full h-full flex items-center justify-center">
+            <div className="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center border border-white/30
                            group-hover:scale-110 transition-transform duration-300">
               <div className="w-0 h-0 border-l-[6px] sm:border-l-[7px] md:border-l-[8px] border-l-white border-t-[4px] sm:border-t-[5px] md:border-t-[6px] border-t-transparent border-b-[4px] sm:border-b-[5px] md:border-b-[6px] border-b-transparent ml-1"></div>
             </div>
+          </div>
+          
+          {/* Video Overlay Text */}
+          <div className="absolute bottom-4 left-4 right-4 text-center z-10">
+            <div className="text-sm sm:text-base text-white font-semibold">Click to Play Video</div>
           </div>
         </motion.div>
 
@@ -114,9 +98,7 @@ export default function HeroSection() {
             <button className="codepen-button w-full sm:w-auto text-sm sm:text-base">
               <span>OPEN PACK</span>
             </button>
-            <button className="border-2 border-purple-500/50 hover:border-purple-500 text-purple-400 px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-sm sm:text-base lg:text-lg font-semibold transition-all hover:bg-purple-500/10 w-full sm:w-auto">
-              VIEW COLLECTION
-            </button>
+            
           </div>
         </motion.div>
       </div>

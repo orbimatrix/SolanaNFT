@@ -306,9 +306,7 @@ export default function SupplyTracker() {
                 <button className="codepen-button text-lg">
                   <span>BUY PACKS</span>
                 </button>
-                <button className="border-2 border-purple-500/50 hover:border-purple-500 text-purple-400 px-10 py-4 rounded-lg text-lg font-semibold transition-all hover:bg-purple-500/10">
-                  VIEW MARKETPLACE
-                </button>
+               
               </div>
             </div>
           </div>
