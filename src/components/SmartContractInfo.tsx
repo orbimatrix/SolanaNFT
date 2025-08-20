@@ -62,8 +62,8 @@ export default function SmartContractInfo() {
               onClick={() => setActiveTab(index)}
               className={`flex items-center space-x-3 px-8 py-4 rounded-xl border-2 transition-all duration-300 ${
                 activeTab === index
-                  ? 'bg-gradient-to-r from-purple-600 to-blue-600 text-white border-purple-500'
-                  : 'border-white/20 hover:border-white/40 text-gray-400 hover:text-white'
+                  ? 'bg-gradient-to-r from-purple-900 to-blue-900 text-white border-purple-700'
+                  : 'border-white/50 hover:border-white/70 text-gray-200 hover:text-white'
               }`}
             >
               <span className="text-2xl">{index === 0 ? '🔒' : index === 1 ? '⚙️' : '🏛️'}</span>
