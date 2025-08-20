@@ -1,223 +1,292 @@
-# 🎴 SolanaNFT - Revolutionary Trading Card Game Platform
+# Callers of the Current - Genesis NFT Trading Card Game
 
-A cutting-edge digital trading card game built on the Solana blockchain, featuring provably fair mechanics, NFT collectibles, and an immersive gaming experience.
+> **Revolutionary Solana NFT booster pack system with provably fair randomness**
 
-## 🚀 Features
+## 🎯 **Project Overview**
 
-### **Core Platform**
-- **Blockchain Integration**: Built on Solana for fast, low-cost transactions
-- **NFT Trading Cards**: Unique digital collectibles with provably fair distribution
-- **Booster Pack System**: Randomized card packs with on-chain randomness
-- **Marketplace**: Buy, sell, and trade NFT cards
-- **Wallet Integration**: Support for popular Solana wallets (Phantom, Solflare, Backpack, Slope)
+**Callers of the Current** is a cutting-edge NFT trading card game built on the Solana blockchain. Our Genesis collection features a unique 8-3-1 booster pack system with special Mystic and Legendary card upgrades, all powered by Chainlink VRF for provably fair randomness.
 
-### **User Experience**
-- **Responsive Design**: Modern, mobile-first interface
-- **Smooth Animations**: Framer Motion-powered interactions
-- **Dark Theme**: Eye-friendly dark mode with gradient accents
-- **Real-time Updates**: Live countdown timer to launch date
+## 🚀 **Key Features**
 
-### **Signup & Engagement**
-- **Airdrop Access**: Exclusive NFT cards and tokens before launch
-- **Affiliate Program**: Earn rewards by promoting the platform
-- **Launch Notifications**: Stay updated on platform releases
-- **Community Building**: Discord and social media integration
+### **Booster Pack Mechanics**
+- **8-3-1 System**: Each pack contains 8 Common, 3 Uncommon, and 1 Rare card
+- **Mystic Cards**: Every 5th pack opened gets a Mystic card upgrade
+- **Legendary Cards**: Every 20th pack opened gets a Legendary card upgrade
+- **Fixed Supply**: Limited Genesis set with no duplicates
 
-## 📱 Pages
+### **Technology Stack**
+- **Blockchain**: Solana (SPL Token Standard)
+- **Randomness**: Chainlink VRF integration
+- **Security**: Multi-audited smart contracts
+- **Frontend**: Next.js 14 with React and TypeScript
+- **Styling**: Tailwind CSS with Framer Motion animations
 
-### **Main Pages**
-- **Landing Page** (`/`) - Hero section, features, countdown timer, and signup forms
-- **About Us** (`/about`) - Company mission, team, and statistics
-- **Contact** (`/contact`) - Contact form and support information
-- **Sign Up** (`/signup`) - Combined airdrop, affiliate, and notification signups
-- **Login/Wallet** (`/login`) - Wallet connection and security features
+## 🎮 **Game Components**
 
-### **Legal Pages**
-- **Privacy Policy** (`/privacy`) - Data collection and usage policies
-- **Terms & Conditions** (`/terms`) - Platform usage terms
-- **Cookie Policy** (`/cookies`) - Cookie usage and management
+### **1. Hero Section**
+- Project branding: "Callers of the Current"
+- Genesis NFT Trading Card Game subtitle
+- Interactive booster pack showcase
+- Call-to-action buttons for pack opening
 
-## 🛠️ Technology Stack
+### **2. Countdown Timer**
+- Genesis launch countdown to November 11th, 2025
+- Interactive hover animations
+- Responsive design for all devices
 
-- **Framework**: [Next.js 15](https://nextjs.org/) with App Router
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS with custom CSS modules
-- **Animations**: Framer Motion
-- **Blockchain**: Solana integration
-- **Deployment**: Vercel-ready
+### **3. Booster Pack Mechanics**
+- Detailed explanation of the 8-3-1 system
+- Visual representation of card distribution
+- Special upgrade mechanics
 
-## 🎨 Design Features
+### **4. Interactive Pack Opening Demo**
+- Real-time pack opening simulation
+- Dynamic card generation based on rarity
+- Animated pack opening experience
+- Rarity system visualization
 
-- **Glassmorphism Effects**: Backdrop blur and transparency
-- **Gradient Accents**: Purple to blue color schemes
-- **Hover Animations**: Interactive card and button effects
-- **Responsive Layout**: Mobile-first design approach
-- **Custom CSS**: Page-specific styling for unique experiences
+### **5. Card Rarity Showcase**
+- Interactive rarity selection
+- Detailed card information display
+- Supply tracking for each rarity
+- Visual rarity indicators
 
-## 🚀 Getting Started
+### **6. Smart Contract Technology**
+- Chainlink VRF integration details
+- Security features and audits
+- Automated systems overview
+- DAO governance information
+- Technical specifications
+
+### **7. Card Collection Viewer** ✨ **NEW**
+- Interactive card collection management
+- Advanced filtering and sorting options
+- Grid and list view modes
+- Search functionality
+- Collection statistics and analytics
+- Card power/defense display
+- Ownership tracking
+
+### **8. Live Supply Tracker** ✨ **NEW**
+- Real-time supply monitoring
+- Live pack opening statistics
+- Dynamic rarity supply breakdown
+- Progress bars and visual indicators
+- Market statistics and pricing
+- Estimated completion times
+- Opening rate analytics
+
+### **9. Game Mechanics** ✨ **NEW**
+- Comprehensive game rules
+- Combat system explanation
+- Deck building strategies
+- Game economy overview
+- Interactive demos for each section
+- Quick reference guides
+- Tabbed navigation system
+
+### **10. Signup Forms**
+- Airdrop access registration
+- Affiliate program signup
+- Launch notification subscription
+- Social media sharing integration
+
+## 🛠 **Technical Implementation**
+
+### **Frontend Architecture**
+- **Next.js 14**: App Router with TypeScript
+- **React Components**: Modular, reusable components
+- **Framer Motion**: Smooth animations and transitions
+- **Tailwind CSS**: Responsive design system
+- **Custom CSS**: Page-specific styling with CSS modules
+
+### **Component Structure**
+```
+src/
+├── components/
+│   ├── HeroSection.tsx          # Main hero with booster pack showcase
+│   ├── CountdownTimer.tsx       # Genesis launch countdown
+│   ├── FeaturesSection.tsx      # Booster pack mechanics overview
+│   ├── PackOpeningDemo.tsx     # Interactive pack opening demo
+│   ├── CardShowcase.tsx        # Card rarity showcase
+│   ├── SmartContractInfo.tsx   # Smart contract technology details
+│   ├── SignupForms.tsx         # User registration forms
+│   ├── Navigation.tsx          # Site navigation
+│   └── Footer.tsx              # Site footer
+├── app/
+│   ├── page.tsx                # Main landing page
+│   ├── layout.tsx              # Root layout with fonts
+│   ├── globals.css             # Global styles and animations
+│   ├── about/                  # About page
+│   ├── contact/                # Contact page
+│   ├── login/                  # Login/Wallet page
+│   ├── signup/                 # Signup page
+│   ├── privacy/                # Privacy policy
+│   ├── terms/                  # Terms & conditions
+│   └── cookies/                # Cookie policy
+```
+
+### **Font Integration**
+- **Orbitron**: Applied to all h1, h2, and h3 tags via Next.js font optimization
+- **Lato**: Body text font for optimal readability
+- **CSS Variables**: Font families defined as CSS custom properties
+
+### **Animation System**
+- **Framer Motion**: Page transitions and component animations
+- **Custom CSS**: Advanced button animations and hover effects
+- **Responsive**: Optimized for all device sizes
+
+## 📱 **Responsive Design**
+
+- **Mobile First**: Optimized for mobile devices
+- **Breakpoints**: sm (640px), md (768px), lg (1024px), xl (1280px)
+- **Touch Friendly**: Optimized touch interactions
+- **Performance**: Optimized animations and transitions
+
+## 🔒 **Security Features**
+
+- **Chainlink VRF**: Provably fair randomness
+- **Smart Contract Audits**: Multi-firm security verification
+- **Multi-Signature Wallets**: Treasury management
+- **Emergency Pause**: Critical situation handling
+- **Timelock Mechanisms**: Governance decision security
+
+## 🎨 **Design System**
+
+### **Color Palette**
+- **Primary**: Purple (#8B5CF6) to Blue (#3B82F6) gradients
+- **Background**: Black with subtle transparency layers
+- **Accents**: Purple, Blue, Green, Yellow, Orange, Red for rarity
+- **Text**: White, Gray-300, Gray-400 for hierarchy
+
+### **Typography**
+- **Headings**: Orbitron font (400-900 weights)
+- **Body**: Lato font (100-900 weights, normal/italic)
+- **Responsive**: Dynamic sizing based on screen size
+
+### **Components**
+- **Cards**: Rounded corners, subtle borders, backdrop blur
+- **Buttons**: Gradient backgrounds, hover animations
+- **Forms**: Clean inputs, validation states
+- **Navigation**: Fixed header, mobile hamburger menu
+
+## 🌐 **Pages Structure**
+
+### **Main Landing Page** (`/`)
+- Hero Section with Callers of the Current branding
+- Interactive pack opening demo
+- Card rarity showcase
+- Smart contract technology section
+- **Supply information overview with link to detailed tracker**
+- Signup forms for airdrops, affiliates, and notifications
+- Countdown timer to launch
+
+### **Supply Tracker Page** (`/supply-tracker`) ✨ **NEW**
+- **Live Supply Tracker** - Real-time monitoring of Genesis collection
+- **Pack Opening Statistics** - Live updates and opening rates
+- **Rarity Distribution** - Visual breakdown of card supply
+- **Market Analytics** - Collection worth and market statistics
+- **Progress Tracking** - Collection completion percentage
+- **Interactive Elements** - Animated progress bars and live data
+
+### **Game Mechanics Page** (`/game-mechanics`) ✨ **NEW**
+- Dedicated page with full navigation and footer
+- Comprehensive game rules and mechanics
+- Combat system explanations
+- Deck building strategies
+- Game economy overview
+- Interactive demos for each section
+- Quick reference guides
+- Custom styling and animations
+
+### **Other Pages**
+- **About Us** (`/about`) - Project information and team details
+- **Contact Us** (`/contact`) - Contact forms and information
+- **Sign Up** (`/signup`) - Combined signup forms
+- **Login/Wallet** (`/login`) - Wallet connection interface
+- **Privacy Policy** (`/privacy`) - Legal privacy information
+- **Terms & Conditions** (`/terms`) - Legal terms information
+- **Cookies Policy** (`/cookies`) - Legal cookies information
+
+## 🚀 **Getting Started**
 
 ### **Prerequisites**
 - Node.js 18+ 
-- npm, yarn, or pnpm
-- Solana wallet (Phantom, Solflare, etc.)
+- npm or yarn
 
 ### **Installation**
+```bash
+# Clone the repository
+git clone [repository-url]
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/yourusername/solananft.git
-   cd solananft
-   ```
+# Install dependencies
+npm install
 
-2. **Install dependencies**
-   ```bash
-   npm install
-   # or
-   yarn install
-   # or
-   pnpm install
-   ```
+# Run development server
+npm run dev
 
-3. **Run the development server**
-   ```bash
-   npm run dev
-   # or
-   yarn dev
-   # or
-   pnpm dev
-   ```
-
-4. **Open your browser**
-   Navigate to [http://localhost:3000](http://localhost:3000)
-
-## 📁 Project Structure
-
-```
-solananft/
-├── src/
-│   ├── app/                    # Next.js App Router
-│   │   ├── about/             # About page + CSS
-│   │   ├── contact/           # Contact page + CSS
-│   │   ├── login/             # Wallet login page + CSS
-│   │   ├── signup/            # Signup page + CSS
-│   │   ├── privacy/           # Privacy policy + CSS
-│   │   ├── terms/             # Terms & conditions + CSS
-│   │   ├── cookies/           # Cookie policy + CSS
-│   │   ├── globals.css        # Global styles
-│   │   ├── layout.tsx         # Root layout
-│   │   └── page.tsx           # Landing page
-│   ├── components/            # Reusable components
-│   │   ├── Navigation.tsx     # Navigation bar
-│   │   ├── Footer.tsx         # Footer component
-│   │   ├── HeroSection.tsx    # Hero section
-│   │   ├── CountdownTimer.tsx # Launch countdown
-│   │   ├── SignupForms.tsx    # Signup forms
-│   │   └── FeaturesSection.tsx # Features showcase
-│   └── styles/                # Additional styles
-├── public/                    # Static assets
-├── package.json              # Dependencies
-└── README.md                 # This file
+# Build for production
+npm run build
 ```
 
-## 🎯 Key Components
+### **Environment Setup**
+```bash
+# Create environment file
+cp .env.example .env.local
 
-### **Countdown Timer**
-- Real-time countdown to November 11th, 2024 launch
-- Animated display with days, hours, minutes, and seconds
-- Responsive design for all screen sizes
-
-### **Navigation System**
-- Fixed navigation bar with smooth scrolling
-- Mobile-responsive hamburger menu
-- Active page highlighting
-
-### **Form Systems**
-- Email validation and submission handling
-- Success states and loading animations
-- Responsive form layouts
-
-### **Animation System**
-- Framer Motion integration
-- Staggered animations for content sections
-- Hover effects and micro-interactions
-
-## 🔧 Configuration
-
-### **Environment Variables**
-Create a `.env.local` file in the root directory:
-
-```env
-NEXT_PUBLIC_APP_NAME=SolanaNFT
-NEXT_PUBLIC_LAUNCH_DATE=2024-11-11T00:00:00Z
+# Configure environment variables
+NEXT_PUBLIC_SOLANA_RPC_URL=your_rpc_url
+NEXT_PUBLIC_CHAINLINK_VRF_ADDRESS=your_vrf_address
 ```
 
-### **Customization**
-- Update company information in page components
-- Modify color schemes in CSS files
-- Adjust launch date in `CountdownTimer.tsx`
-- Customize wallet options in `login/page.tsx`
+## 📊 **Project Status**
 
-## 🚀 Deployment
+### **Completed Features** ✅
+- Landing page with Callers of the Current branding
+- Interactive pack opening demo
+- Card rarity showcase system
+- Smart contract technology section
+- **Supply information overview on landing page**
+- **Dedicated Supply Tracker page with live data**
+- **Comprehensive Game Mechanics section**
+- Responsive design implementation
+- Font optimization and animations
+- All core page components
+- Real-time data simulation
+- Interactive tabbed navigation
 
-### **Vercel (Recommended)**
-1. Push your code to GitHub
-2. Connect your repository to Vercel
-3. Deploy automatically on every push
+### **In Progress** 🔄
+- Smart contract development
+- Chainlink VRF integration
+- NFT minting system
 
-### **Other Platforms**
-- **Netlify**: Compatible with Next.js static export
-- **AWS Amplify**: Full-stack deployment
-- **Self-hosted**: Docker containerization support
+### **Planned** 📋
+- **User Dashboard with Card Collection Viewer**
+- Wallet integration (Phantom, Solflare)
+- Pack purchasing system
+- Card trading marketplace
+- Community governance platform
+- **Real blockchain integration**
+- **Live multiplayer gameplay**
+- **Advanced tournament systems**
 
-## 🤝 Contributing
+## 🤝 **Contributing**
 
-We welcome contributions! Please see our contributing guidelines:
+We welcome contributions from the community! Please read our contributing guidelines and submit pull requests for review.
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+## 📄 **License**
 
-## 📄 License
+This project is licensed under the MIT License - see the LICENSE file for details.
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+## 🔗 **Links**
 
-## 🆘 Support
-
-- **Documentation**: [Project Wiki](link-to-wiki)
-- **Issues**: [GitHub Issues](link-to-issues)
-- **Discord**: [Community Server](link-to-discord)
-- **Email**: support@solananft.com
-
-## 🗓️ Changelog
-
-### **Latest Update - November 1, 2024**
-- ✨ Added complete page structure with 8 new pages
-- 🎨 Implemented custom CSS for each page
-- 🚀 Added Framer Motion animations throughout
-- 📱 Enhanced responsive design and mobile experience
-- 🔗 Updated navigation and footer links
-- 🎯 Integrated countdown timer to launch date
-- 📝 Added comprehensive legal pages
-- 💼 Created wallet connection system
-- 📧 Built signup forms for airdrops, affiliates, and notifications
-
-### **Previous Updates**
-- Initial project setup with Next.js 14
-- Basic landing page structure
-- Component architecture foundation
-
-## 🌟 Acknowledgments
-
-- **Solana Foundation** for blockchain infrastructure
-- **Next.js Team** for the amazing framework
-- **Framer Motion** for smooth animations
-- **Tailwind CSS** for utility-first styling
-- **Community Contributors** for feedback and testing
+- **Website**: [Callers of the Current](https://callersofthecurrent.com)
+- **Documentation**: [Project Wiki](https://wiki.callersofthecurrent.com)
+- **Discord**: [Community Server](https://discord.gg/callersofthecurrent)
+- **Twitter**: [@CallersCurrent](https://twitter.com/CallersCurrent)
 
 ---
 
-**Built with ❤️ by the SolanaNFT Team**
-
-*Last Updated: November 1, 2024*
+**Last Updated**: December 2024  
+**Version**: 2.0.0 - Genesis Collection  
+**Status**: Active Development

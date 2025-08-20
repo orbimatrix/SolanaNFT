@@ -52,10 +52,10 @@ export default function CountdownTimer() {
           className="mb-12 sm:mb-16"
         >
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
-            Launch Countdown
+            Genesis Launch Countdown
           </h1>
           <p className="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto">
-            Get ready for the revolution! Our Solana NFT trading card game launches on November 11th, 2025.
+            Get ready for the revolution! Callers of the Current Genesis collection launches on November 11th, 2025.
           </p>
         </motion.div>
 

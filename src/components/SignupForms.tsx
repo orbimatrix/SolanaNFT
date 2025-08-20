@@ -35,10 +35,10 @@ export default function SignupForms() {
         {/* Section Header */}
         <div className="text-center mb-12 sm:mb-16 lg:mb-20">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 sm:mb-6">
-            Get Ready for Launch
+            Join the Genesis Collection
           </h2>
           <p className="text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto">
-            Join our community and be among the first to experience the future of NFT trading card games.
+            Be among the first to experience Callers of the Current and secure your place in the Genesis NFT collection.
           </p>
         </div>
 

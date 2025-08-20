@@ -1,101 +1,121 @@
+'use client';
+
+import { motion } from 'framer-motion';
+
 export default function FeaturesSection() {
   const features = [
     {
-      icon: "🎴",
-      title: "Booster Packs",
-      description: "8 Common, 3 Uncommon, 1 Rare card per pack with special Mystic and Legendary cards",
-      color: "from-purple-500/20 to-pink-500/20",
-      borderColor: "border-purple-500/30"
+      icon: '📦',
+      title: '8-3-1 System',
+      description: 'Each pack contains 8 Common, 3 Uncommon, and 1 Rare card'
     },
     {
-      icon: "🃏",
-      title: "Starter Decks",
-      description: "60 randomized cards drawn exclusively from the Common rarity pool",
-      color: "from-blue-500/20 to-cyan-500/20",
-      borderColor: "border-blue-500/30"
+      icon: '✨',
+      title: 'Mystic Cards',
+      description: 'Every 5th pack contains a special Mystic card upgrade'
     },
     {
-      icon: "🔒",
-      title: "Provably Fair",
-      description: "On-chain randomness using commit-reveal mechanism for transparent gameplay",
-      color: "from-green-500/20 to-emerald-500/20",
-      borderColor: "border-green-500/30"
+      icon: '👑',
+      title: 'Legendary Cards',
+      description: 'Every 20th pack contains an ultra-rare Legendary card'
     },
     {
-      icon: "💎",
-      title: "NFT Ownership",
-      description: "True ownership of your cards with ability to trade, sell, or gift them",
-      color: "from-yellow-500/20 to-orange-500/20",
-      borderColor: "border-yellow-500/30"
+      icon: '🔒',
+      title: 'Provably Fair',
+      description: 'Chainlink VRF ensures truly random card distribution'
     },
     {
-      icon: "🌐",
-      title: "Cross-Platform",
-      description: "Play on Windows, Mac, Linux, and mobile devices seamlessly",
-      color: "from-indigo-500/20 to-purple-500/20",
-      borderColor: "border-indigo-500/30"
+      icon: '📊',
+      title: 'Supply Management',
+      description: 'Limited Genesis collection with only 10,000 packs'
     },
     {
-      icon: "⚡",
-      title: "Solana Speed",
-      description: "Lightning-fast transactions and minimal fees on the Solana blockchain",
-      color: "from-red-500/20 to-pink-500/20",
-      borderColor: "border-red-500/30"
+      icon: '⚡',
+      title: 'Solana Powered',
+      description: 'Lightning-fast transactions and minimal gas fees'
     }
   ];
 
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-black/20">
+    <section className="py-16 sm:py-20 lg:py-24 bg-black/50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-12 sm:mb-16 lg:mb-20">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 sm:mb-6">
-            Game Features
+            Booster Pack Mechanics
           </h2>
           <p className="text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto">
-            Discover what makes our Solana NFT trading card game truly revolutionary
+            Discover the revolutionary 8-3-1 card system with special Mystic and Legendary upgrades
           </p>
         </div>
 
         {/* Features Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
           {features.map((feature, index) => (
-            <div
-              key={index}
-              className={`bg-gradient-to-br ${feature.color} backdrop-blur-sm border ${feature.borderColor} rounded-2xl p-6 sm:p-8 hover:border-opacity-50 transition-all duration-300 group hover:transform hover:scale-105`}
+            <motion.div
+              key={feature.title}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: index * 0.1 }}
+              whileHover={{ scale: 1.05, y: -5 }}
+              className="bg-black/30 backdrop-blur-sm border border-white/10 rounded-2xl p-8 text-center hover:border-purple-500/30 transition-all duration-300"
             >
-              <div className="text-center">
-                <div className="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
-                  <span className="text-3xl sm:text-4xl">{feature.icon}</span>
-                </div>
-                <h3 className="text-xl sm:text-2xl font-bold text-white mb-3">
-                  {feature.title}
-                </h3>
-                <p className="text-gray-300 text-sm sm:text-base leading-relaxed">
-                  {feature.description}
-                </p>
-              </div>
-            </div>
+              <div className="text-5xl mb-6">{feature.icon}</div>
+              <h3 className="text-xl font-bold text-white mb-4">{feature.title}</h3>
+              <p className="text-gray-300 leading-relaxed">{feature.description}</p>
+            </motion.div>
           ))}
         </div>
 
-        {/* Bottom CTA */}
-        <div className="text-center mt-12 sm:mt-16 lg:mt-20">
-          <div className="bg-gradient-to-r from-purple-600/20 to-blue-600/20 backdrop-blur-sm border border-purple-500/30 rounded-2xl p-6 sm:p-8 max-w-2xl mx-auto">
-            <h3 className="text-2xl sm:text-3xl font-bold text-white mb-4">
-              Ready to Start Your Collection?
-            </h3>
-            <p className="text-gray-300 mb-6 text-sm sm:text-base">
-              Join thousands of players already building their NFT card collections
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="bg-purple-600 hover:bg-purple-700 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold transition-all transform hover:scale-105">
-                Start Playing
-              </button>
-              <button className="border-2 border-purple-500/50 hover:border-purple-500 text-purple-400 px-6 sm:px-8 py-3 sm:py-4 rounded-lg text-base sm:text-lg font-semibold transition-all hover:bg-purple-500/10">
-                View Cards
-              </button>
+        {/* Supply Info Section */}
+        <div className="mb-16">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            className="bg-gradient-to-r from-purple-600/10 to-blue-600/10 backdrop-blur-sm border border-purple-500/20 rounded-2xl p-8 text-center"
+          >
+            <h3 className="text-2xl font-bold text-white mb-6">Genesis Collection Supply</h3>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-6">
+              <div className="text-center">
+                <div className="text-3xl font-bold text-white mb-2">10,000</div>
+                <div className="text-gray-300">Total Packs</div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-white mb-2">120,000</div>
+                <div className="text-gray-300">Total Cards</div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-white mb-2">5</div>
+                <div className="text-gray-300">Rarity Tiers</div>
+              </div>
+              <div className="text-center">
+                <div className="text-3xl font-bold text-white mb-2">Limited</div>
+                <div className="text-gray-300">Edition</div>
+              </div>
             </div>
+            <p className="text-gray-300 mb-6">
+              Monitor real-time supply tracking and pack opening statistics
+            </p>
+            <a 
+              href="/supply-tracker" 
+              className="inline-block bg-purple-600 hover:bg-purple-700 text-white px-8 py-3 rounded-lg font-semibold transition-all transform hover:scale-105"
+            >
+              View Live Supply Tracker
+            </a>
+          </motion.div>
+        </div>
+
+        {/* Call to Action */}
+        <div className="text-center">
+          <h3 className="text-2xl font-bold text-white mb-6">
+            Ready to Open Your First Pack?
+          </h3>
+          <div className="flex flex-col sm:flex-row gap-1 justify-center items-center">
+            <button className="codepen-button">
+              <span>OPEN PACK</span>
+            </button>
+            
           </div>
         </div>
       </div>

@@ -10,9 +10,9 @@ export default function Footer() {
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center space-x-2 mb-4">
               <div className="w-8 h-8 bg-gradient-to-r from-purple-400 to-blue-500 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-lg">S</span>
+                <span className="text-white font-bold text-lg">C</span>
               </div>
-              <span className="text-white font-bold text-xl">SolanaNFT</span>
+              <span className="text-white font-bold text-xl">Callers of the Current</span>
             </div>
             <p className="text-gray-300 mb-4 max-w-md">
               The future of trading card games is here. Experience provably fair NFT gaming on Solana blockchain.
