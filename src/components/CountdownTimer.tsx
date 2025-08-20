@@ -12,23 +12,31 @@ export default function CountdownTimer() {
   });
 
   useEffect(() => {
-    const launchDate = new Date('2024-11-11T00:00:00Z').getTime();
+    // Set launch date to November 11th, 2025 at 00:00:00 UTC
+    const launchDate = new Date('2025-11-11T00:00:00Z').getTime();
 
-    const timer = setInterval(() => {
+    const updateTimer = () => {
       const now = new Date().getTime();
       const distance = launchDate - now;
 
       if (distance > 0) {
-        setTimeLeft({
-          days: Math.floor(distance / (1000 * 60 * 60 * 24)),
-          hours: Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)),
-          minutes: Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60)),
-          seconds: Math.floor((distance % (1000 * 60)) / 1000)
-        });
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        setTimeLeft({ days, hours, minutes, seconds });
       } else {
+        // Launch date has passed
         setTimeLeft({ days: 0, hours: 0, minutes: 0, seconds: 0 });
       }
-    }, 1000);
+    };
+
+    // Update immediately
+    updateTimer();
+    
+    // Then update every second
+    const timer = setInterval(updateTimer, 1000);
 
     return () => clearInterval(timer);
   }, []);
@@ -43,11 +51,11 @@ export default function CountdownTimer() {
           transition={{ duration: 0.6 }}
           className="mb-12 sm:mb-16"
         >
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
             Launch Countdown
-          </h2>
+          </h1>
           <p className="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto">
-            Get ready for the revolution! Our Solana NFT trading card game launches on November 11th, 2024.
+            Get ready for the revolution! Our Solana NFT trading card game launches on November 11th, 2025.
           </p>
         </motion.div>
 
@@ -58,12 +66,17 @@ export default function CountdownTimer() {
             initial={{ opacity: 0, scale: 0.8 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="bg-gradient-to-br from-purple-600/20 to-purple-800/20 backdrop-blur-sm border border-purple-500/30 rounded-2xl p-4 sm:p-6"
+            whileHover={{ 
+              scale: 1.05,
+              y: -5,
+              transition: { duration: 0.2 }
+            }}
+            className="bg-gradient-to-br from-purple-600/20 to-purple-800/20 backdrop-blur-sm border border-purple-500/30 rounded-2xl p-4 sm:p-6 cursor-pointer group hover:border-purple-400/60 hover:shadow-2xl hover:shadow-purple-500/25 transition-all duration-300"
           >
-            <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-purple-400 mb-2">
+            <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-purple-400 mb-2 group-hover:text-purple-300 transition-colors duration-300">
               {timeLeft.days.toString().padStart(2, '0')}
             </div>
-            <div className="text-sm sm:text-base text-gray-300">Days</div>
+            <div className="text-sm sm:text-base text-gray-300 group-hover:text-white transition-colors duration-300">Days</div>
           </motion.div>
 
           {/* Hours */}
@@ -71,12 +84,17 @@ export default function CountdownTimer() {
             initial={{ opacity: 0, scale: 0.8 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="bg-gradient-to-br from-blue-600/20 to-blue-800/20 backdrop-blur-sm border border-blue-500/30 rounded-2xl p-4 sm:p-6"
+            whileHover={{ 
+              scale: 1.05,
+              y: -5,
+              transition: { duration: 0.2 }
+            }}
+            className="bg-gradient-to-br from-blue-600/20 to-blue-800/20 backdrop-blur-sm border border-blue-500/30 rounded-2xl p-4 sm:p-6 cursor-pointer group hover:border-blue-400/60 hover:shadow-2xl hover:shadow-blue-500/25 transition-all duration-300"
           >
-            <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-blue-400 mb-2">
+            <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-blue-400 mb-2 group-hover:text-blue-300 transition-colors duration-300">
               {timeLeft.hours.toString().padStart(2, '0')}
             </div>
-            <div className="text-sm sm:text-base text-gray-300">Hours</div>
+            <div className="text-sm sm:text-base text-gray-300 group-hover:text-white transition-colors duration-300">Hours</div>
           </motion.div>
 
           {/* Minutes */}
@@ -84,12 +102,17 @@ export default function CountdownTimer() {
             initial={{ opacity: 0, scale: 0.8 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="bg-gradient-to-br from-green-600/20 to-green-800/20 backdrop-blur-sm border border-green-500/30 rounded-2xl p-4 sm:p-6"
+            whileHover={{ 
+              scale: 1.05,
+              y: -5,
+              transition: { duration: 0.2 }
+            }}
+            className="bg-gradient-to-br from-green-600/20 to-green-800/20 backdrop-blur-sm border border-green-500/30 rounded-2xl p-4 sm:p-6 cursor-pointer group hover:border-green-400/60 hover:shadow-2xl hover:shadow-green-500/25 transition-all duration-300"
           >
-            <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-green-400 mb-2">
+            <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-green-400 mb-2 group-hover:text-green-300 transition-colors duration-300">
               {timeLeft.minutes.toString().padStart(2, '0')}
             </div>
-            <div className="text-sm sm:text-base text-gray-300">Minutes</div>
+            <div className="text-sm sm:text-base text-gray-300 group-hover:text-white transition-colors duration-300">Minutes</div>
           </motion.div>
 
           {/* Seconds */}
@@ -97,12 +120,17 @@ export default function CountdownTimer() {
             initial={{ opacity: 0, scale: 0.8 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.4 }}
-            className="bg-gradient-to-br from-red-600/20 to-red-800/20 backdrop-blur-sm border border-red-500/30 rounded-2xl p-4 sm:p-6"
+            whileHover={{ 
+              scale: 1.05,
+              y: -5,
+              transition: { duration: 0.2 }
+            }}
+            className="bg-gradient-to-br from-red-600/20 to-red-800/20 backdrop-blur-sm border border-red-500/30 rounded-2xl p-4 sm:p-6 cursor-pointer group hover:border-red-400/60 hover:shadow-2xl hover:shadow-red-500/25 transition-all duration-300"
           >
-            <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-red-400 mb-2">
+            <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-red-400 mb-2 group-hover:text-red-300 transition-colors duration-300">
               {timeLeft.seconds.toString().padStart(2, '0')}
             </div>
-            <div className="text-sm sm:text-base text-gray-300">Seconds</div>
+            <div className="text-sm sm:text-base text-gray-300 group-hover:text-white transition-colors duration-300">Seconds</div>
           </motion.div>
         </div>
 

@@ -25,8 +25,8 @@ body {
   font-family: 'Lato', Arial, Helvetica, sans-serif;
 }
 
-/* Apply Orbitron font to all h1 tags */
-h1 {
+/* Apply Orbitron font to all h1 and h2 tags */
+h1, h2 {
   font-family: 'Orbitron', monospace;
   font-weight: 700;
   letter-spacing: 0.05em;
