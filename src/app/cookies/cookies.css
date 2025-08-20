@@ -1,0 +1,261 @@
+/* Cookies Policy Page Specific Styles */
+
+.cookies-hero {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(59, 130, 246, 0.1) 100%);
+}
+
+.cookies-content-container {
+  backdrop-filter: blur(25px);
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: all 0.3s ease;
+}
+
+.cookies-content-container:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px rgba(139, 92, 246, 0.2);
+}
+
+.cookies-section {
+  transition: all 0.3s ease;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 0.75rem;
+}
+
+.cookies-section:hover {
+  background: rgba(0, 0, 0, 0.1);
+  transform: translateX(5px);
+}
+
+.cookies-section h2 {
+  color: #ffffff;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.cookies-section h2::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.cookies-section:hover h2::after {
+  width: 100px;
+}
+
+.cookies-section p {
+  color: #d1d5db;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.cookies-section ul {
+  color: #d1d5db;
+  margin-left: 1.5rem;
+}
+
+.cookies-section li {
+  margin-bottom: 0.5rem;
+  position: relative;
+}
+
+.cookies-section li::before {
+  content: '•';
+  color: #8b5cf6;
+  font-weight: bold;
+  position: absolute;
+  left: -1.5rem;
+}
+
+.cookie-type-card {
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.cookie-type-card:hover {
+  background: rgba(0, 0, 0, 0.5);
+  border-color: rgba(139, 92, 246, 0.5);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(139, 92, 246, 0.2);
+}
+
+.cookie-type-card h3 {
+  color: #ffffff;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  font-size: 1.25rem;
+}
+
+.cookie-type-card p {
+  color: #d1d5db;
+  margin-bottom: 0.5rem;
+}
+
+.cookie-type-card .examples {
+  color: #9ca3af;
+  font-size: 0.875rem;
+  font-style: italic;
+}
+
+.contact-info-box {
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  margin-top: 1rem;
+  transition: all 0.3s ease;
+}
+
+.contact-info-box:hover {
+  background: rgba(0, 0, 0, 0.5);
+  border-color: rgba(139, 92, 246, 0.5);
+  transform: translateY(-2px);
+}
+
+.contact-info-box strong {
+  color: #8b5cf6;
+}
+
+/* Section animations */
+.cookies-section {
+  animation: fadeInUp 0.6s ease forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.cookies-section:nth-child(1) { animation-delay: 0.1s; }
+.cookies-section:nth-child(2) { animation-delay: 0.2s; }
+.cookies-section:nth-child(3) { animation-delay: 0.3s; }
+.cookies-section:nth-child(4) { animation-delay: 0.4s; }
+.cookies-section:nth-child(5) { animation-delay: 0.5s; }
+.cookies-section:nth-child(6) { animation-delay: 0.6s; }
+.cookies-section:nth-child(7) { animation-delay: 0.7s; }
+.cookies-section:nth-child(8) { animation-delay: 0.8s; }
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Cookie type specific colors */
+.cookie-type-card.essential {
+  border-left: 4px solid #10b981;
+}
+
+.cookie-type-card.essential:hover {
+  border-left-color: #34d399;
+}
+
+.cookie-type-card.performance {
+  border-left: 4px solid #3b82f6;
+}
+
+.cookie-type-card.performance:hover {
+  border-left-color: #60a5fa;
+}
+
+.cookie-type-card.functional {
+  border-left: 4px solid #8b5cf6;
+}
+
+.cookie-type-card.functional:hover {
+  border-left-color: #a78bfa;
+}
+
+.cookie-type-card.marketing {
+  border-left: 4px solid #f59e0b;
+}
+
+.cookie-type-card.marketing:hover {
+  border-left-color: #fbbf24;
+}
+
+/* Highlight effects */
+.cookies-section:hover {
+  background: rgba(139, 92, 246, 0.05);
+}
+
+.cookies-section h2:hover {
+  color: #a78bfa;
+}
+
+/* Note box styling */
+.note-box {
+  background: rgba(139, 92, 246, 0.1);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.note-box p {
+  color: #a78bfa;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .cookies-hero h1 {
+    font-size: 3rem;
+  }
+  
+  .cookies-content-container {
+    padding: 1.5rem;
+  }
+  
+  .cookies-section {
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .cookies-section h2 {
+    font-size: 1.5rem;
+  }
+  
+  .cookie-type-card {
+    padding: 1rem;
+    margin-bottom: 1rem;
+  }
+}
+
+/* Print styles */
+@media print {
+  .cookies-hero {
+    background: none;
+  }
+  
+  .cookies-content-container {
+    background: white;
+    color: black;
+    box-shadow: none;
+  }
+  
+  .cookies-section h2 {
+    color: black;
+  }
+  
+  .cookies-section p,
+  .cookies-section li {
+    color: black;
+  }
+  
+  .cookie-type-card {
+    background: white;
+    border: 1px solid #ccc;
+  }
+}
